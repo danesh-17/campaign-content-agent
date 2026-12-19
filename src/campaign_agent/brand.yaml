@@ -1,0 +1,9 @@
+brand: Pelican Row
+domain: pelicanrow.example
+postal_address: "100 Harbor Way, Anytown, CT 00000"
+voice: [warm, playful, coastal, never pushy]
+banned_words: [cheap, guaranteed, miracle, "act now", "don't miss out", "once in a lifetime", "no risk"]
+max_exclamations: 2
+claim_keywords: [organic, sustainable, eco-friendly, recycled, "made in usa", "fair trade"]
+approved_claims: ["100% cotton", "machine washable"]
+sms_quiet_hours: {start: 21, end: 8}

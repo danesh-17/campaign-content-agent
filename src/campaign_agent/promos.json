@@ -1,0 +1,6 @@
+[
+  {"code": "SPRING20", "kind": "percent", "value": 20, "start": "2026-03-01", "end": "2026-03-31"},
+  {"code": "SHIPFREE", "kind": "free_shipping", "value": 0, "start": "2026-03-01", "end": "2026-06-30"},
+  {"code": "WELCOME10", "kind": "percent", "value": 10, "start": "2026-01-01", "end": "2026-12-31"},
+  {"code": "WINTER25", "kind": "percent", "value": 25, "start": "2026-01-02", "end": "2026-01-15"}
+]

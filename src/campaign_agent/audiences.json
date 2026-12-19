@@ -1,0 +1,6 @@
+[
+  {"name": "spring-lapsed-buyers", "description": "Bought before 2025-09, nothing since", "total": 4200, "email_consented": 3600, "sms_consented": 900},
+  {"name": "loyalty-gold", "description": "Top loyalty tier members", "total": 1500, "email_consented": 1450, "sms_consented": 1100},
+  {"name": "new-subscribers", "description": "Signed up in the last 30 days", "total": 2100, "email_consented": 2100, "sms_consented": 0},
+  {"name": "boutique-fans", "description": "Store-only shoppers", "total": 800, "email_consented": 0, "sms_consented": 0}
+]
